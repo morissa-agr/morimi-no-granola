@@ -405,6 +405,53 @@
   .p-num{font-size:3.4rem}
   .product-info .spec dd{font-weight:500}
   @media (prefers-color-scheme: dark){ .sec-head .en{color:#937d64} }
+
+  /* ============ Mobile typography: readable line breaks on phones ============ */
+  html{-webkit-text-size-adjust:100%}
+  h1,h2,h3,.poem{line-break:strict;text-wrap:balance}
+  @media (max-width:640px){
+    body{font-size:15px;line-height:1.9;letter-spacing:.02em}
+    .wrap{padding:0 14px}
+    section.block>.wrap{border-radius:26px;padding:40px 18px}
+    .en{letter-spacing:.18em}
+    /* hero */
+    .hero{padding:40px 0 4px}
+    .hero .kicker{font-size:1rem}
+    .hero h1{font-size:clamp(1.85rem,8.4vw,2.3rem);line-height:1.5;letter-spacing:.04em}
+    .hero h1 .thin{font-size:.6em;line-height:1.75}
+    .hero p.lead{font-size:.95rem;line-height:1.9}
+    .hero-actions{flex-direction:column;align-items:stretch;max-width:320px;margin-left:auto;margin-right:auto}
+    .hero-actions .btn{width:100%}
+    .hero-photo figcaption{left:10px;bottom:10px;font-size:.72rem;padding:6px 10px}
+    /* section headings */
+    .sec-head{margin-bottom:26px}
+    .sec-head .en{font-size:1.4rem;letter-spacing:.1em}
+    .sec-head h2{font-size:1.5rem;line-height:1.55;letter-spacing:.05em}
+    .sec-head p{font-size:.94rem}
+    /* poem */
+    .poem{font-size:1.18rem;line-height:2.05;letter-spacing:.04em}
+    /* cards & products */
+    .card,.craft .card{padding:26px 20px}
+    .card h3,.step h3,.flavor-card h3{font-size:1.16rem}
+    .flavor-card{padding:24px 20px}
+    .p-card{padding:24px 20px 28px}
+    .p-num{font-size:2.5rem}
+    .p-card h3{font-size:1.26rem}
+    .spec div{gap:10px}
+    .spec dt{flex-basis:5.4em;letter-spacing:.08em}
+    .spec dd{overflow-wrap:anywhere}
+    .product-info{padding:24px 20px}
+    .product-body{padding:26px 20px}
+    /* tabs / faq / misc */
+    .tabs button{padding:9px 16px;font-size:.85rem}
+    .tab-panel{padding:22px 20px}
+    .tab-panel .big{font-size:1.2rem}
+    details.faq-item{padding:4px 16px}
+    .faq-item summary{font-size:.98rem}
+    .brand .bsub{letter-spacing:.24em}
+    .profile{justify-items:center}
+    .ship-table th,.ship-table td,.legal-table th,.legal-table td{padding-left:14px;padding-right:14px}
+  }
 </style>
 </head>
 <body>
