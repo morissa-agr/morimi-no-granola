@@ -375,6 +375,36 @@
     .snum{background:#5a4634;color:#f2e9df}
     .sec-head .en{color:#8d7a66}
   }
+
+  /* ============ Typography: contrast & hierarchy ============ */
+  body{font-size:15.5px;line-height:1.95;letter-spacing:.03em}
+  /* English display labels: italic serif, large and faint */
+  .sec-head .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;
+    font-size:1.9rem;letter-spacing:.14em;text-transform:none;color:#c6b5a3;line-height:1.1}
+  .sec-head h2{font-size:clamp(1.9rem,4.2vw,2.6rem);letter-spacing:.08em;margin-top:2px}
+  /* hero hierarchy */
+  .hero h1{font-size:clamp(2.6rem,6.4vw,4.1rem);letter-spacing:.06em}
+  .hero h1 .thin{font-family:"Yomogi","Zen Kaku Gothic New",sans-serif;font-weight:400;
+    color:var(--bark);letter-spacing:.04em}
+  .hero p.lead{font-size:.98rem}
+  /* handwritten accents */
+  .flow-note strong,.shop-note strong{font-family:"Yomogi","Zen Kaku Gothic New",sans-serif;
+    font-size:1.06em;letter-spacing:.03em}
+  /* rounded gothic for UI labels & buttons */
+  .btn,.btn-placeholder,.navlinks a{font-family:"Zen Maru Gothic","Zen Kaku Gothic New",sans-serif;font-weight:700;letter-spacing:.06em}
+  .hero-tags span{font-family:"Zen Maru Gothic","Zen Kaku Gothic New",sans-serif;letter-spacing:.08em}
+  /* serif sub-headings with presence */
+  .card h3,.step h3,.flavor-card h3{font-size:1.28rem;letter-spacing:.06em}
+  .faq-item summary{font-family:"Shippori Mincho",serif;font-weight:600;font-size:1.05rem;letter-spacing:.04em}
+  .poem{font-size:clamp(1.45rem,3.4vw,2.05rem);letter-spacing:.06em}
+  /* spec labels vs values */
+  .spec dt{font-family:"Zen Maru Gothic","Zen Kaku Gothic New",sans-serif;font-weight:700;letter-spacing:.14em}
+  /* price stands out: serif bold, larger */
+  .p-card .spec div:nth-child(2) dd{font-family:"Shippori Mincho",serif;font-weight:700;font-size:1.22rem;letter-spacing:.05em}
+  .p-card h3{font-size:1.42rem;letter-spacing:.07em}
+  .p-num{font-size:3.4rem}
+  .product-info .spec dd{font-weight:500}
+  @media (prefers-color-scheme: dark){ .sec-head .en{color:#937d64} }
 </style>
 </head>
 <body>
